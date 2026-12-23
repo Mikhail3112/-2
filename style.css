@@ -1,0 +1,22 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+button {
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+#addHeight {
+    background-color: green;
+    color: white;
+}
+
+#filterHeight {
+    background-color: blue;
+    color: white;
+}
+
+li {
+    margin: 5px 0;
+}
