@@ -5,19 +5,20 @@ const heightList = document.getElementById('heightList');
 const addBtn = document.getElementById('addBtn');
 const filterBtn = document.getElementById('filterBtn');
 
+
 function renderList(array) {
     heightList.innerHTML = '';
 
-    array.forEach(function(height) {
+    for (let i = 0; i < array.length; i++) {
         const li = document.createElement('li');
-        li.textContent = height + ' см';
+        li.textContent = array[i] + ' см';
         heightList.appendChild(li);
-    });
+    }
 }
+
 
 addBtn.addEventListener('click', function() {
     const height = prompt('Введите рост ученика:');
-
 
     if (height === null || height.trim() === '') {
         alert('Рост не введён!');
@@ -32,7 +33,6 @@ addBtn.addEventListener('click', function() {
     }
 
     heights.push(number);
-
     renderList(heights);
 });
 
